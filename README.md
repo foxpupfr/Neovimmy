@@ -64,7 +64,7 @@ npm install -g tree-sitter-cli # Universal Node.js installtion method
 
 ### linux
 ```
-git clone https://github.com/foxpupfr/dotfiles.git
+git clone https://github.com/foxpupfr/neovimmy.git
 rm -rf ~/.config/nvim
 cp -r dotfiles/nvim ~/.config 
 ```
@@ -78,7 +78,7 @@ rm -rf ~/.config/nvim
 - I suggest using powershell
 - Before installing you have to enable the nerdfont you installed in powershell go to powershell properties (right click on top bar of powershell) -> font -> Select CaskaydiaCove NFM in the font Selection window -> click ok
 ```
-git clone https://github.com/foxpupfr/dotfiles.git
+git clone https://github.com/foxpupfr/neovimmy.git
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "~/AppData/Local/nvim-data"
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "~/AppData/Local/nvim"
 cp -Recurse dotfiles/nvim ~/Appdata/Local
