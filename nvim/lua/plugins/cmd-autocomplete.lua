@@ -1,1 +1,3 @@
-return{ 'nvim-mini/mini.cmdline', version = '*' }
+return{
+    'nvim-mini/mini.cmdline', version = '*' 
+}

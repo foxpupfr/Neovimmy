@@ -9,7 +9,7 @@ vim.keymap.set("n", "<leader>fe", ":NvimTreeClose<cr>")
 vim.keymap.set("n", "<leader>th", ":Themery<cr>")
 
 --Transparancy
-vim.keymap.set("n", "<leader>tth", ":TransparentToggle<cr>")
+vim.keymap.set("n", "<leader>tt", ":TransparentToggle<cr>")
 
 --One search
 vim.keymap.set("n", "<leader>ss", ":lua require('onesearch').search()<CR>")

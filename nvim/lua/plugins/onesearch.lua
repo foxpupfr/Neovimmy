@@ -1,1 +1,3 @@
-return{ 'lfrati/onesearch.nvim'}
+return{
+    'lfrati/onesearch.nvim'
+}

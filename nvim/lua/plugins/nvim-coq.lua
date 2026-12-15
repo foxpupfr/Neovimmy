@@ -1,8 +1,7 @@
 return{
-  "neovim/nvim-lspconfig", -- REQUIRED: for native Neovim LSP integration
-  lazy = false, -- REQUIRED: tell lazy.nvim to start this plugin at startup
+  "neovim/nvim-lspconfig", 
+  lazy = false, 
   dependencies = {
-    -- main one
     { "ms-jpq/coq_nvim", branch = "coq" },
 
     -- 9000+ Snippets
@@ -19,10 +18,8 @@ return{
   },
   init = function()
     vim.g.coq_settings = {
-        -- Your COQ settings here
     }
   end,
   config = function()
-    -- Your LSP settings here
   end,
 }
