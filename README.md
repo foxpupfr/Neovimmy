@@ -4,7 +4,7 @@ ___
 # Table of contents
 
 - [1. About the config](#about)
-- [2. Installation of dependecies](#installation-of-dependencies)
+- [2. Installation of dependencies](#installation-of-dependencies)
 - [3. Installation of actuall configuration](#actual-installation)
 - [4. Usage](#usage)
 - [5. Known quirks and fixes](#known-quirks-and-fixes)
