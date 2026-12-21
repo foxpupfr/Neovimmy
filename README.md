@@ -66,7 +66,7 @@ npm install -g tree-sitter-cli # Universal Node.js installtion method
 ```
 git clone https://github.com/foxpupfr/neovimmy.git
 rm -rf ~/.config/nvim
-cp -r dotfiles/nvim ~/.config 
+cp -r neovimmy/nvim ~/.config 
 ```
 - To remove this nvim config 
 ```
@@ -81,7 +81,7 @@ rm -rf ~/.config/nvim
 git clone https://github.com/foxpupfr/neovimmy.git
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "~/AppData/Local/nvim-data"
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "~/AppData/Local/nvim"
-cp -Recurse dotfiles/nvim ~/Appdata/Local
+cp -Recurse neovimmy/nvim ~/Appdata/Local
 ```
 - To remove this nvim config 
 ```
