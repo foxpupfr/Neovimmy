@@ -34,7 +34,7 @@ require('mini.cmdline').setup() --mini cmdline plugin
 --lsp
 local coq = require "coq"
 vim.lsp.enable('pyright')
-vim.lsp.enable('rust_analuszer')
+vim.lsp.enable('rust_analyzer')
 vim.lsp.inline_completion.enable()
 
 
